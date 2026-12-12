@@ -1,0 +1,45 @@
+## Interface: 120200, 120107, 016001, 050504, 040402, 038002, 030405, 011509, 020506
+## Title: GoldWatch
+## Notes: Professional gold tracker - compatible with all WoW versions
+## Author: Levindo
+## Version: 2.1.0
+## SavedVariables: GoldWatchDB
+## SavedVariablesPerCharacter: GoldWatchCharDB
+## OptionalDeps: LibStub, LibDataBroker-1.1, LibDBIcon-1.0, TradeSkillMaster, Auctionator
+## X-Category: Economy
+## X-License: MIT
+
+Locales\Locale.lua
+Locales\enUS.lua
+Locales\ptBR.lua
+Locales\esMX.lua
+Locales\deDE.lua
+Locales\ruRU.lua
+Locales\zhCN.lua
+Core\Database.lua
+Core\Settings.lua
+Core\Migrations.lua
+Modules\Money.lua
+Modules\Time.lua
+Modules\ItemPricing.lua
+Modules\Tracking.lua
+Modules\Sessions.lua
+Modules\Goals.lua
+Modules\History.lua
+Modules\Rankings.lua
+Modules\Hyperspawn.lua
+Modules\Loot.lua
+Modules\Events.lua
+Modules\Export.lua
+UI\Factory.lua
+UI\Skin.lua
+UI\Main.lua
+UI\Config.lua
+UI\HistoryWindow.lua
+UI\RankingsWindow.lua
+UI\GoalWindow.lua
+UI\Minimap.lua
+UI\Alerts.lua
+UI\HUD.lua
+Commands.lua
+Core\Init.lua
